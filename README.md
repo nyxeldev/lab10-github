@@ -1,4 +1,6 @@
-# lab10-github
+# lab10-github\
+\
+> Bu qator GitHub veb-interfeysi orqali qoshildi (pull sinovi uchun).
 
 **Git asoslari** fanidan 10-laboratoriya ishi uchun namunaviy repozitoriya.
 
