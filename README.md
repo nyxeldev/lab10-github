@@ -23,3 +23,4 @@ Bu repozitoriyada GitHub bilan autentifikatsiyaning ikkita usuli amalda sinaladi
 ```bash
 python app.py
 ```
+_Oxirgi tahrir: GitHub veb-interfeysi orqali (SSH pull sinovi)._
